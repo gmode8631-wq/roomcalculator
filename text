@@ -1,0 +1,27 @@
+Program Explanation
+This program is a simple text-based navigation system with two “rooms” and a basic calculator.
+Rooms
+The program starts in Room 1.
+In Room 1, the user has three options:
+Use a simple addition calculator.
+Go to Room 2.
+Exit the program.
+In Room 2, the user can:
+Return to Room 1.
+Exit the program.
+Calculator Function
+The calculator allows the user to enter two numbers.
+It adds the two numbers together and displays the result.
+After calculating, the user can:
+Return to Room 1
+Go to Room 2
+Exit the program
+Program Flow
+The program uses function calls (room1, room2, calculator) to move between different parts.
+The program continues running until the user chooses to exit.
+Purpose
+This program demonstrates:
+Function usage in Python
+User input handling
+Simple navigation between different program states
+Basic arithmetic operations
